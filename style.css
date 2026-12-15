@@ -1,0 +1,251 @@
+/* 1. Degiskenler */
+:root {
+  --ana-renk: #1b6b7a;
+  --ana-renk-koyu: #134e59;
+  --ikincil-renk: #d97a4a;
+  --metin: #1f2933;
+  --metin-soluk: #52606d;
+  --arka-plan: #f8f6f2;
+  --kart-arka-plan: #ffffff;
+  --kenarlik: #dce1e6;
+  --hata: #c0392b;
+  --basari: #1e8449;
+  --beyaz: #ffffff;
+  --golge: rgba(0, 0, 0, 0.08);
+  --kaplama: rgba(15, 23, 30, 0.55);
+  --bosluk: 1rem;
+  --kose: 0.6rem;
+}
+
+body.koyu {
+  --ana-renk: #4db6c7;
+  --ana-renk-koyu: #3595a6;
+  --ikincil-renk: #eb9568;
+  --metin: #eef2f5;
+  --metin-soluk: #b0bcc7;
+  --arka-plan: #13191e;
+  --kart-arka-plan: #1d262e;
+  --kenarlik: #2f3c47;
+  --hata: #e57373;
+  --basari: #52be80;
+  --golge: rgba(0, 0, 0, 0.35);
+  --kaplama: rgba(0, 0, 0, 0.65);
+}
+
+/* 2. Temel ayarlar */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--metin);
+  background-color: var(--arka-plan);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Lora", serif;
+  line-height: 1.3;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 1.9rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--ana-renk);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--ikincil-renk);
+  outline-offset: 2px;
+}
+
+/* 3. Genel ogeler */
+main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5rem var(--bosluk);
+}
+
+.buton {
+  display: inline-block;
+  padding: 0.65rem 1.15rem;
+  border: 1px solid var(--ana-renk);
+  border-radius: var(--kose);
+  background-color: var(--ana-renk);
+  color: var(--beyaz);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.buton:hover {
+  background-color: var(--ana-renk-koyu);
+  text-decoration: none;
+}
+
+.buton-ikincil {
+  background-color: transparent;
+  color: var(--ana-renk);
+}
+
+.buton-ikincil:hover {
+  background-color: var(--ana-renk);
+  color: var(--beyaz);
+}
+
+.bolum {
+  margin-bottom: 2.5rem;
+}
+
+/* 4. Bolumler ve bilesenler */
+.ust-cubuk {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem var(--bosluk);
+  background-color: var(--kart-arka-plan);
+  border-bottom: 1px solid var(--kenarlik);
+  box-shadow: 0 2px 6px var(--golge);
+}
+
+.logo {
+  font-family: "Lora", serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ana-renk);
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+.menu-butonu,
+.tema-butonu {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  background-color: var(--arka-plan);
+  color: var(--metin);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.menu-butonu:hover,
+.tema-butonu:hover {
+  border-color: var(--ana-renk);
+}
+
+.gezinme {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--kenarlik);
+  order: 4;
+}
+
+.gezinme.acik {
+  display: flex;
+}
+
+.gezinme a {
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--kose);
+  color: var(--metin);
+  font-weight: 500;
+}
+
+.gezinme a:hover {
+  background-color: var(--arka-plan);
+  text-decoration: none;
+}
+
+.gezinme a.aktif {
+  background-color: var(--ana-renk);
+  color: var(--beyaz);
+}
+
+.alt-bilgi {
+  margin-top: 3rem;
+  padding: 1.5rem var(--bosluk);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--metin-soluk);
+  background-color: var(--kart-arka-plan);
+  border-top: 1px solid var(--kenarlik);
+}
+
+.alt-bilgi p {
+  margin: 0.3rem 0;
+}
+
+/* 5. Medya sorgulari */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .menu-butonu {
+    display: none;
+  }
+
+  .gezinme {
+    display: flex;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 0;
+    border-top: none;
+    order: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  main {
+    padding: 2rem var(--bosluk);
+  }
+
+  .ust-cubuk {
+    padding: 1rem 2rem;
+  }
+}
