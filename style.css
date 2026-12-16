@@ -97,9 +97,10 @@ main {
   padding: 1.5rem var(--bosluk);
 }
 
-.buton {
+.buton,
+.btn {
   display: inline-block;
-  padding: 0.65rem 1.15rem;
+  padding: 0.6rem 1.05rem;
   border: 1px solid var(--ana-renk);
   border-radius: var(--kose);
   background-color: var(--ana-renk);
@@ -110,7 +111,8 @@ main {
   cursor: pointer;
 }
 
-.buton:hover {
+.buton:hover,
+.btn:hover {
   background-color: var(--ana-renk-koyu);
   text-decoration: none;
 }
@@ -218,6 +220,271 @@ main {
   margin: 0.3rem 0;
 }
 
+/* Menu ve sepet */
+.filtre-alani {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.kategori-butonlari {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filtre-btn {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  background-color: var(--kart-arka-plan);
+  color: var(--metin);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.filtre-btn:hover {
+  border-color: var(--ana-renk);
+}
+
+.filtre-btn.secili {
+  background-color: var(--ana-renk);
+  border-color: var(--ana-renk);
+  color: var(--beyaz);
+}
+
+.arama-kutusu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 24rem;
+}
+
+.arama-kutusu label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.arama-kutusu input {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  background-color: var(--kart-arka-plan);
+  color: var(--metin);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.ozet-satiri {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--metin-soluk);
+}
+
+.menu-duzeni {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.urun-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.bos-durum {
+  grid-column: 1 / -1;
+  padding: 1.5rem;
+  text-align: center;
+  background-color: var(--kart-arka-plan);
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  color: var(--metin-soluk);
+}
+
+.urun-karti {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--kart-arka-plan);
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  overflow: hidden;
+  box-shadow: 0 2px 6px var(--golge);
+}
+
+.urun-karti img {
+  width: 100%;
+  height: 11rem;
+  object-fit: cover;
+}
+
+.etiket-yeni {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.65rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--kose);
+  background-color: var(--ikincil-renk);
+  color: var(--beyaz);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.urun-icerik {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.5rem;
+}
+
+.urun-icerik h3 {
+  margin: 0;
+}
+
+.urun-icerik p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--metin-soluk);
+  flex: 1;
+}
+
+.etiket-vejetaryen {
+  align-self: flex-start;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--kose);
+  background-color: var(--basari);
+  color: var(--beyaz);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.urun-alt {
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.urun-fiyat {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ana-renk);
+}
+
+.sepet-kutusu {
+  padding: 1.25rem;
+  background-color: var(--kart-arka-plan);
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  box-shadow: 0 2px 6px var(--golge);
+}
+
+.sepet-listesi {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sepet-bos {
+  margin: 0;
+  color: var(--metin-soluk);
+  font-size: 0.95rem;
+}
+
+.sepet-satir {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--kenarlik);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.sepet-bilgi {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.sepet-ad {
+  font-weight: 500;
+}
+
+.sepet-tutar {
+  font-weight: 600;
+  color: var(--ana-renk);
+}
+
+.sepet-kontroller {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.adet-btn,
+.cikar-btn {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  background-color: var(--arka-plan);
+  color: var(--metin);
+  font-family: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.adet-btn:hover,
+.cikar-btn:hover {
+  border-color: var(--ana-renk);
+}
+
+.cikar-btn {
+  margin-left: auto;
+  color: var(--hata);
+  border-color: var(--hata);
+}
+
+.sepet-adet {
+  min-width: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.sepet-uyari {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--hata);
+  font-weight: 500;
+}
+
+.sepet-toplam {
+  margin: 0 0 0.85rem;
+  font-weight: 600;
+}
+
+.sepet-bosalt-btn {
+  width: 100%;
+  background-color: transparent;
+  color: var(--hata);
+  border-color: var(--hata);
+}
+
+.sepet-bosalt-btn:hover {
+  background-color: var(--hata);
+  color: var(--beyaz);
+}
+
 /* 5. Medya sorgulari */
 @media (min-width: 768px) {
   h1 {
@@ -247,5 +514,9 @@ main {
 
   .ust-cubuk {
     padding: 1rem 2rem;
+  }
+
+  .menu-duzeni {
+    grid-template-columns: 1fr 320px;
   }
 }
