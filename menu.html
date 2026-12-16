@@ -22,8 +22,39 @@
     <button type="button" class="tema-butonu" id="temaButonu">Koyu tema</button>
   </header>
 
-  <main>
+     <main class="kapsayici">
     <h1>Menü</h1>
+
+    <section class="filtre-alani">
+      <div class="kategori-butonlari">
+        <button type="button" class="filtre-btn secili" data-kategori="tumu">Tümü</button>
+        <button type="button" class="filtre-btn" data-kategori="kahve">Kahveler</button>
+        <button type="button" class="filtre-btn" data-kategori="soguk-icecek">Soğuk İçecekler</button>
+        <button type="button" class="filtre-btn" data-kategori="tatli">Tatlılar</button>
+        <button type="button" class="filtre-btn" data-kategori="atistirmalik">Atıştırmalıklar</button>
+        <button type="button" class="filtre-btn" id="vejetaryen-btn">Yalnızca vejetaryen</button>
+      </div>
+
+      <div class="arama-kutusu">
+        <label for="menu-arama">Menüde ara:</label>
+        <input type="search" id="menu-arama" placeholder="Ürün adı veya açıklama...">
+      </div>
+
+      <p class="ozet-satiri" id="ozet-satiri"></p>
+    </section>
+
+    <div class="menu-duzeni">
+      <section class="urun-listesi" id="urun-listesi"></section>
+
+      <aside class="sepet-kutusu">
+        <h2>Sepetim</h2>
+        <ul class="sepet-listesi" id="sepet-listesi"></ul>
+        <p class="sepet-uyari" id="sepet-uyari"></p>
+        <p class="sepet-toplam" id="sepet-toplam">Toplam: 0 ürün — 0 TL</p>
+        <button type="button" class="btn sepet-bosalt-btn" id="sepet-bosalt-btn">Sepeti boşalt</button>
+      </aside>
+    </div>
+  </main>
   </main>
 
   <footer class="alt-bilgi">
