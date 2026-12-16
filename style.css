@@ -485,6 +485,108 @@ main {
   color: var(--beyaz);
 }
 
+/* Ana sayfa, hakkimizda ve iletisim */
+.hero {
+  padding: 2.5rem 1.5rem;
+  border-radius: var(--kose);
+  background-color: var(--kart-arka-plan);
+  border: 1px solid var(--kenarlik);
+  box-shadow: 0 2px 6px var(--golge);
+}
+
+.hero-icerik {
+  max-width: 640px;
+}
+
+.hero-icerik p {
+  color: var(--metin-soluk);
+  margin-bottom: 1.5rem;
+}
+
+.hero-butonlar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.bolum-baslik {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.bolum-baslik h2 {
+  margin-bottom: 0;
+}
+
+.ozellik-izgarasi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.bilgi-karti {
+  padding: 1.25rem;
+  background-color: var(--kart-arka-plan);
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  box-shadow: 0 2px 6px var(--golge);
+}
+
+.bilgi-karti p:last-child {
+  margin-bottom: 0;
+}
+
+.iletisim-duzeni {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.iletisim-formu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-grubu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-grubu label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.form-grubu input,
+.form-grubu textarea {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--kose);
+  background-color: var(--arka-plan);
+  color: var(--metin);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.hata-mesaji {
+  font-size: 0.85rem;
+  color: var(--hata);
+}
+
+.form-sonuc {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--basari);
+}
+
 /* 5. Medya sorgulari */
 @media (min-width: 768px) {
   h1 {
@@ -504,6 +606,14 @@ main {
     padding-top: 0;
     border-top: none;
     order: 0;
+  }
+
+  .hero {
+    padding: 3.5rem 2.5rem;
+  }
+
+  .iletisim-duzeni {
+    grid-template-columns: 1fr 1.3fr;
   }
 }
 
