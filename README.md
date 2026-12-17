@@ -19,4 +19,4 @@ Kıyı Kafe için HTML5, CSS3 ve Vanilla JavaScript (ES6 modülleri) kullanılar
 - **Duyarlı Tasarım:** Mobil, tablet ve masaüstü ekranlara uyumlu CSS Grid ve Flexbox düzeni.
 
 ## Yerel Çalıştırma
-Proje klasöründe terminalden `npx serve` komutunu çalıştırdıktan sonra tarayıcıda `http://localhost:3000` adresini açabilirsiniz.
+Proje klasöründe terminalden `npx serve` komutunu çalıştırdıktan sonra tarayıcıda `http://localhost:3000` adresini açabilirsiniz.-
