@@ -1,22 +1,43 @@
-# Kıyı Kafe — BPR103 Ödev 1
+# BPR 103 Ödev 1 Sahil Kafesi Web Sitesi
 
-**Öğrenci:** Cemil Altunay  
-**Öğrenci No:** 260053015  
-**Ders:** BPR 103 — Web Tasarımı ve Kodlama  
+Ders Kodu: BPR 103
+Ders Adı: Web Tasarımı ve Kodlama
+Dönem: 2026-2027 Güz
+Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+Ödev No: 1
+Ödev Adı: Sahil Kafesi Web Sitesi
+Öğrenci Adı Soyadı: Cemil Altunay
+Öğrenci No: 260053015
+Program: Bilgisayar Programcılığı
+GitHub Kullanıcı Adı: cemilaltunay64-cmyk
+GitHub Repo Linki: https://github.com/cemilaltunay64-cmyk/bpr103-odev1-260053015
+Yayın Adresi: https://cemilaltunay64-cmyk.github.io/bpr103-odev1-260053015/
 
-## Canlı Önizleme (GitHub Pages)
-https://cemilaltunay64-cmyk.github.io/bpr103-odev1-260053015/
+## Kafe hakkında
+Kıyı Kafe, Alanya sahilinde taze kahve, soğuk içecek, tatlı ve atıştırmalıklar sunan hayali bir sahil kafesidir. Web sitesi, müşterilerin menüyü inceleyip sipariş sepeti oluşturabilmesi ve masa ayırtabilmesi için mobil uyumlu olarak hazırlanmıştır.
 
-## Proje Hakkında
-Kıyı Kafe için HTML5, CSS3 ve Vanilla JavaScript (ES6 modülleri) kullanılarak geliştirilmiş çok sayfalı ve duyarlı (responsive) web uygulaması.
+## Ekran görüntüleri
+### Geniş Ekran Görünümü
+![Ana Sayfa Masaüstü](ekran-goruntuleri/anasayfa-masaustu.png)
+
+### Telefon Görünümü
+![Ana Sayfa Mobil](ekran-goruntuleri/anasayfa-mobil.png)
 
 ## Özellikler
-- **4 Sayfa Yapısı:** Ana Sayfa (`index.html`), Menü (`menu.html`), Hakkımızda (`hakkimizda.html`) ve İletişim (`iletisim.html`).
-- **Açık / Koyu Tema:** CSS değişkenleri ve `localStorage` ile kalıcı tema tercihi.
-- **Menü Filtreleme ve Arama:** Kategoriye göre filtreleme, vejetaryen filtresi ve anlık metin arama.
-- **Sepet Yönetimi:** Ürün ekleme, adet artırma/azaltma (ürün başı en fazla 10 adet), çıkarma, sepeti boşaltma ve `localStorage` ile veriyi saklama.
-- **İletişim Formu Doğrulama:** Ad soyad, e-posta ve mesaj alanları için istemci tarafı (client-side) doğrulama.
-- **Duyarlı Tasarım:** Mobil, tablet ve masaüstü ekranlara uyumlu CSS Grid ve Flexbox düzeni.
+- Dört sayfalık anlamsal HTML5 yapısı (`index.html`, `menu.html`, `hakkimizda.html`, `iletisim.html`)
+- `localStorage` ile kalıcı açık ve koyu tema seçimi
+- Telefonda açılıp kapanabilen gezinme menüsü ve tüm sayfalarda güncel sepet adedi
+- Ana sayfada dinamik açık/kapalı rozeti, rastgele günün önerisi ve öne çıkan ürünler
+- Kategori, vejetaryen filtresi ve anlık arama ile menü listeleme
+- Ürün başı en fazla 10 adet sınırlı, `localStorage` destekli sepet yönetimi
+- İstemci taraflı doğrulamalı masa ayırtma formu, karakter sayacı ve son talepler listesi
 
-## Yerel Çalıştırma
-Proje klasöründe terminalden `npx serve` komutunu çalıştırdıktan sonra tarayıcıda `http://localhost:3000` adresini açabilirsiniz.-
+## Kullanılan teknolojiler
+- HTML5
+- CSS3 (Değişkenler, Flexbox, Grid, Medya Sorguları)
+- Vanilla JavaScript (ES6 Modülleri, DOM, `localStorage`)
+- Git ve GitHub Pages
+
+## Kaynaklar ve lisanslar
+- Yazı tipleri: Google Fonts — SIL Open Font License
+- Görseller: Unsplash (`https://unsplash.com`) — Unsplash Lisansı
